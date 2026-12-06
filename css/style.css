@@ -305,39 +305,50 @@ footer {
     white-space: nowrap;
 }
 
+.review-section {
+    text-align: left;
+}
+
 .review-section h3 {
-    color: #1B5E20;
-    margin-bottom: 15px;
-    border-top: 1px solid #E0E0E0;
+    color: #15803D;
+    margin-bottom: 16px;
+    border-top: 1px solid #E2E8F0;
     padding-top: 20px;
 }
 
 .review-item {
-    padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 16px 18px;
     border-radius: 8px;
     margin-bottom: 12px;
-    border-left: 4px solid #CCCCCC;
-    background: #FAFAFA;
+    border: 1px solid #E2E8F0;
+    border-left: 4px solid #CBD5E1;
+    background: #F8FAFC;
+    text-align: left;
 }
 
 .review-item.correct {
-    border-left-color: #2E7D32;
-    background: #F1F8E9;
+    border-left-color: #15803D;
+    background: #F0FDF4;
 }
 
 .review-item.wrong {
-    border-left-color: #C62828;
-    background: #FFEBEE;
+    border-left-color: #DC2626;
+    background: #FEF2F2;
 }
 
 .review-q {
-    font-weight: bold;
-    margin-bottom: 6px;
+    font-weight: 600;
+    color: #0F172A;
+    margin: 0;
 }
 
 .review-meta {
     font-size: 14px;
-    color: #333333;
+    color: #334155;
+    margin: 0;
 }
 
 /* Progress indicator */
