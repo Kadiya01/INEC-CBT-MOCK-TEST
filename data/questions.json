@@ -1,0 +1,4828 @@
+{
+  "sessions": [
+    {
+      "name": "Session 1",
+      "duration": 30,
+      "questions": [
+        {
+          "id": 1,
+          "q": "Which body is responsible for conducting federal elections in Nigeria?",
+          "opts": [
+            "Nigerian Police Force",
+            "INEC",
+            "National Assembly",
+            "Federal Civil Service Commission"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 2,
+          "q": "Choose the word closest in meaning to 'Abundant'.",
+          "opts": [
+            "Scarce",
+            "Plentiful",
+            "Limited",
+            "Empty"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 3,
+          "q": "What is 15% of 200?",
+          "opts": [
+            "20",
+            "25",
+            "30",
+            "35"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 4,
+          "q": "What does CPU stand for?",
+          "opts": [
+            "Central Processing Unit",
+            "Computer Personal Unit",
+            "Central Program Utility",
+            "Control Processing User"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 5,
+          "q": "What is the capital of Nigeria?",
+          "opts": [
+            "Lagos",
+            "Kano",
+            "Abuja",
+            "Kaduna"
+          ],
+          "ans": 2,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 6,
+          "q": "Choose the opposite of 'Generous'.",
+          "opts": [
+            "Kind",
+            "Selfish",
+            "Helpful",
+            "Friendly"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 7,
+          "q": "Simplify: 8 × 7 − 12.",
+          "opts": [
+            "44",
+            "48",
+            "52",
+            "56"
+          ],
+          "ans": 0,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 8,
+          "q": "Which device is primarily used to enter text into a computer?",
+          "opts": [
+            "Monitor",
+            "Printer",
+            "Keyboard",
+            "Speaker"
+          ],
+          "ans": 2,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 9,
+          "q": "How many states are in Nigeria?",
+          "opts": [
+            "30",
+            "36",
+            "37",
+            "40"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 10,
+          "q": "Choose the correctly spelt word.",
+          "opts": [
+            "Accomodation",
+            "Acommodation",
+            "Accommodation",
+            "Acomodation"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 11,
+          "q": "Find the average of 10, 20, 30 and 40.",
+          "opts": [
+            "20",
+            "25",
+            "30",
+            "35"
+          ],
+          "ans": 1,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 12,
+          "q": "Which of these is an operating system?",
+          "opts": [
+            "Microsoft Word",
+            "Google Chrome",
+            "Windows 11",
+            "Adobe Photoshop"
+          ],
+          "ans": 2,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 13,
+          "q": "What is the minimum voting age in Nigeria?",
+          "opts": [
+            "16 years",
+            "18 years",
+            "20 years",
+            "21 years"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 14,
+          "q": "Complete the sentence: She _____ to school every day.",
+          "opts": [
+            "go",
+            "going",
+            "goes",
+            "gone"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 15,
+          "q": "A trader buys an item for ₦4,000 and sells it for ₦5,000. What is the profit?",
+          "opts": [
+            "₦500",
+            "₦1,000",
+            "₦1,500",
+            "₦2,000"
+          ],
+          "ans": 1,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 16,
+          "q": "Which of the following is an example of an input device?",
+          "opts": [
+            "Monitor",
+            "Projector",
+            "Mouse",
+            "Printer"
+          ],
+          "ans": 2,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 17,
+          "q": "Which arm of government interprets the law?",
+          "opts": [
+            "Executive",
+            "Legislature",
+            "Judiciary",
+            "Civil Service"
+          ],
+          "ans": 2,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 18,
+          "q": "Choose the synonym of 'Brief'.",
+          "opts": [
+            "Short",
+            "Long",
+            "Wide",
+            "Heavy"
+          ],
+          "ans": 0,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 19,
+          "q": "What is the square root of 144?",
+          "opts": [
+            "10",
+            "11",
+            "12",
+            "14"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 20,
+          "q": "What does URL stand for?",
+          "opts": [
+            "Universal Resource Link",
+            "Uniform Resource Locator",
+            "United Reference Location",
+            "Uniform Reading Link"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 21,
+          "q": "What is the name of Nigeria's national legislature?",
+          "opts": [
+            "National Assembly",
+            "Federal Council",
+            "Supreme Council",
+            "National Executive"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 22,
+          "q": "Identify the noun in this sentence: 'The teacher explained the lesson.'",
+          "opts": [
+            "Explained",
+            "The",
+            "Teacher",
+            "Lesson"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 23,
+          "q": "If 5 notebooks cost ₦1,500, how much will 8 notebooks cost at the same rate?",
+          "opts": [
+            "₦2,000",
+            "₦2,200",
+            "₦2,400",
+            "₦2,500"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 24,
+          "q": "Which file extension is commonly used for Microsoft Excel workbooks?",
+          "opts": [
+            ".docx",
+            ".xlsx",
+            ".pptx",
+            ".txt"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 25,
+          "q": "Which organisation is responsible for maintaining Nigeria's currency?",
+          "opts": [
+            "Nigerian Customs Service",
+            "Central Bank of Nigeria",
+            "INEC",
+            "Nigerian Ports Authority"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 26,
+          "q": "Choose the word that is closest in meaning to 'Assist'.",
+          "opts": [
+            "Hinder",
+            "Help",
+            "Refuse",
+            "Avoid"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 27,
+          "q": "Choose the antonym of 'Ancient'.",
+          "opts": [
+            "Old",
+            "Historic",
+            "Modern",
+            "Former"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 28,
+          "q": "Calculate: 125 ÷ 5.",
+          "opts": [
+            "20",
+            "25",
+            "30",
+            "35"
+          ],
+          "ans": 1,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 29,
+          "q": "Which of these is a web browser?",
+          "opts": [
+            "Microsoft Excel",
+            "Google Chrome",
+            "Windows Defender",
+            "Microsoft Access"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 30,
+          "q": "How many geopolitical zones does Nigeria have?",
+          "opts": [
+            "Four",
+            "Five",
+            "Six",
+            "Seven"
+          ],
+          "ans": 2,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 31,
+          "q": "Choose the correct plural form of 'Child'.",
+          "opts": [
+            "Childs",
+            "Childes",
+            "Children",
+            "Childrens"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 32,
+          "q": "Solve: 3x + 5 = 20.",
+          "opts": [
+            "3",
+            "5",
+            "7",
+            "10"
+          ],
+          "ans": 1,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 33,
+          "q": "What is the primary function of RAM?",
+          "opts": [
+            "Permanent storage",
+            "Temporary working memory",
+            "Printing documents",
+            "Connecting to the internet"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 34,
+          "q": "Which body registers political parties in Nigeria?",
+          "opts": [
+            "INEC",
+            "Nigerian Police Force",
+            "Supreme Court",
+            "Federal Executive Council"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 35,
+          "q": "Complete the sentence: Neither John nor his friends _____ present.",
+          "opts": [
+            "was",
+            "is",
+            "were",
+            "has"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 36,
+          "q": "Convert 0.75 to a percentage.",
+          "opts": [
+            "7.5%",
+            "25%",
+            "50%",
+            "75%"
+          ],
+          "ans": 3,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 37,
+          "q": "Which device displays visual output from a computer?",
+          "opts": [
+            "Keyboard",
+            "Monitor",
+            "Scanner",
+            "Microphone"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 38,
+          "q": "Which city was Nigeria's capital before Abuja?",
+          "opts": [
+            "Ibadan",
+            "Enugu",
+            "Lagos",
+            "Kano"
+          ],
+          "ans": 2,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 39,
+          "q": "Choose the word nearest in meaning to 'Cautious'.",
+          "opts": [
+            "Careful",
+            "Careless",
+            "Reckless",
+            "Hasty"
+          ],
+          "ans": 0,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 40,
+          "q": "What is the perimeter of a square with a side of 6 cm?",
+          "opts": [
+            "12 cm",
+            "18 cm",
+            "24 cm",
+            "36 cm"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 41,
+          "q": "What does HTTP stand for?",
+          "opts": [
+            "Hypertext Transfer Protocol",
+            "High Text Transmission Process",
+            "Hyperlink Transfer Program",
+            "Host Transfer Text Protocol"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 42,
+          "q": "What is the official language used for government business in Nigeria?",
+          "opts": [
+            "Hausa",
+            "Yoruba",
+            "English",
+            "Igbo"
+          ],
+          "ans": 2,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 43,
+          "q": "Choose the correctly punctuated sentence.",
+          "opts": [
+            "Where are you going.",
+            "Where are you going?",
+            "Where are you going!",
+            "Where, are you going."
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 44,
+          "q": "A car travels 180 km in 3 hours. What is its average speed?",
+          "opts": [
+            "40 km/h",
+            "50 km/h",
+            "60 km/h",
+            "90 km/h"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 45,
+          "q": "Which of these is an example of an output device?",
+          "opts": [
+            "Mouse",
+            "Keyboard",
+            "Printer",
+            "Scanner"
+          ],
+          "ans": 2,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 46,
+          "q": "What is the tenure of a Nigerian president under the 1999 Constitution?",
+          "opts": [
+            "Three years",
+            "Four years",
+            "Five years",
+            "Six years"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 47,
+          "q": "What is the past tense of 'Write'?",
+          "opts": [
+            "Writed",
+            "Written",
+            "Wrote",
+            "Writing"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 48,
+          "q": "Find the next number: 2, 4, 8, 16, __.",
+          "opts": [
+            "20",
+            "24",
+            "30",
+            "32"
+          ],
+          "ans": 3,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 49,
+          "q": "Which of these is the strongest password?",
+          "opts": [
+            "123456",
+            "password",
+            "John123",
+            "T9#qL2@pR7"
+          ],
+          "ans": 3,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 50,
+          "q": "Which institution conducts Nigeria's population census?",
+          "opts": [
+            "INEC",
+            "National Population Commission",
+            "Central Bank of Nigeria",
+            "Federal Ministry of Education"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 51,
+          "q": "What is one-half of 80?",
+          "opts": [
+            "20",
+            "30",
+            "40",
+            "60"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 52,
+          "q": "Choose the synonym of 'Diligent'.",
+          "opts": [
+            "Lazy",
+            "Hardworking",
+            "Careless",
+            "Weak"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 53,
+          "q": "What is ⅔ of  ninety?",
+          "opts": [
+            "30",
+            "45",
+            "60",
+            "75"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 54,
+          "q": "What is the main purpose of antivirus software?",
+          "opts": [
+            "Create documents",
+            "Protect against malicious software",
+            "Increase screen brightness",
+            "Print files"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 55,
+          "q": "Which document is commonly used to identify a registered Nigerian voter?",
+          "opts": [
+            "International passport only",
+            "Permanent Voter's Card",
+            "Driver's licence only",
+            "National Assembly certificate"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 56,
+          "q": "Choose the correct word: The medicine had a positive _____ on the patient.",
+          "opts": [
+            "affect",
+            "effect",
+            "effort",
+            "infect"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 57,
+          "q": "Calculate the simple interest on ₦10,000 at 5% per annum for 2 years.",
+          "opts": [
+            "₦500",
+            "₦1,000",
+            "₦1,500",
+            "₦2,000"
+          ],
+          "ans": 1,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 58,
+          "q": "Which part of a computer performs arithmetic and logical operations?",
+          "opts": [
+            "ALU",
+            "Monitor",
+            "Keyboard",
+            "Hard disk"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 59,
+          "q": "Which branch of government is responsible for implementing laws?",
+          "opts": [
+            "Judiciary",
+            "Legislature",
+            "Executive",
+            "Electoral tribunal"
+          ],
+          "ans": 2,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 60,
+          "q": "Choose the correct sentence.",
+          "opts": [
+            "He don't like rice.",
+            "He doesn't likes rice.",
+            "He doesn't like rice.",
+            "He not like rice."
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 61,
+          "q": "Express ¾ as a decimal.",
+          "opts": [
+            "0.25",
+            "0.50",
+            "0.75",
+            "1.25"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 62,
+          "q": "What does LAN stand for?",
+          "opts": [
+            "Local Area Network",
+            "Large Access Node",
+            "Long Area Network",
+            "Linked Application Network"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 63,
+          "q": "What is the name of Nigeria's national anthem adopted in 2024?",
+          "opts": [
+            "Arise, O Compatriots",
+            "Nigeria, We Hail Thee",
+            "Land of Unity",
+            "One Nation, One People"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 64,
+          "q": "What is the opposite of 'Expand'?",
+          "opts": [
+            "Increase",
+            "Extend",
+            "Contract",
+            "Enlarge"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 65,
+          "q": "A rectangle has a length of 8 cm and width of 5 cm. What is its area?",
+          "opts": [
+            "13 cm²",
+            "26 cm²",
+            "40 cm²",
+            "80 cm²"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 66,
+          "q": "Which of these is a cloud storage service?",
+          "opts": [
+            "Google Drive",
+            "Calculator",
+            "Notepad",
+            "Paint"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 67,
+          "q": "Which institution is responsible for interpreting the Nigerian Constitution?",
+          "opts": [
+            "Central Bank of Nigeria",
+            "Supreme Court",
+            "INEC",
+            "Nigerian Customs Service"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 68,
+          "q": "Choose the correctly spelt word.",
+          "opts": [
+            "Seperate",
+            "Separate",
+            "Seperete",
+            "Seperrate"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 69,
+          "q": "If 12 workers complete a task in 6 days, how many worker-days are required?",
+          "opts": [
+            "18",
+            "36",
+            "72",
+            "96"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 70,
+          "q": "Which protocol is commonly used to send emails?",
+          "opts": [
+            "SMTP",
+            "HTTP",
+            "FTP",
+            "DHCP"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 71,
+          "q": "What is the main purpose of an election manifesto?",
+          "opts": [
+            "To list court judgments",
+            "To explain a political party's policies and plans",
+            "To register voters",
+            "To appoint judges"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 72,
+          "q": "Complete the analogy: Bird is to fly as fish is to ____.",
+          "opts": [
+            "Run",
+            "Swim",
+            "Walk",
+            "Climb"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 73,
+          "q": "What is the next number in the sequence: 5, 10, 20, 40, __?",
+          "opts": [
+            "45",
+            "60",
+            "80",
+            "100"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 74,
+          "q": "What does PDF stand for?",
+          "opts": [
+            "Portable Document Format",
+            "Personal Data File",
+            "Printed Document Form",
+            "Program Design File"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 75,
+          "q": "Which Nigerian body is responsible for registering births and deaths?",
+          "opts": [
+            "National Population Commission",
+            "INEC",
+            "Federal Road Safety Corps",
+            "Nigerian Immigration Service"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 76,
+          "q": "Which of these is an example of an output device?",
+          "opts": [
+            "Scanner",
+            "Keyboard",
+            "Monitor",
+            "Mouse"
+          ],
+          "ans": 2,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 77,
+          "q": "Choose the word nearest in meaning to 'Reluctant'.",
+          "opts": [
+            "Willing",
+            "Unwilling",
+            "Excited",
+            "Eager"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 78,
+          "q": "What is 35% of 400?",
+          "opts": [
+            "120",
+            "130",
+            "140",
+            "150"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 79,
+          "q": "Which of these is a programming language?",
+          "opts": [
+            "HTML",
+            "Python",
+            "Windows",
+            "Google Chrome"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 80,
+          "q": "How many members make up the Nigerian Senate?",
+          "opts": [
+            "100",
+            "109",
+            "120",
+            "360"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 81,
+          "q": "Choose the correct comparative form of 'Good'.",
+          "opts": [
+            "Gooder",
+            "More good",
+            "Best",
+            "Better"
+          ],
+          "ans": 3,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 82,
+          "q": "A sum of ₦6,000 is shared in the ratio 2:3. What is the smaller share?",
+          "opts": [
+            "₦2,000",
+            "₦2,400",
+            "₦3,000",
+            "₦3,600"
+          ],
+          "ans": 1,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 83,
+          "q": "What is the main function of a computer firewall?",
+          "opts": [
+            "Edit photographs",
+            "Monitor and control network traffic",
+            "Increase storage capacity",
+            "Create spreadsheets"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 84,
+          "q": "Which Nigerian institution is responsible for monetary policy?",
+          "opts": [
+            "INEC",
+            "Central Bank of Nigeria",
+            "National Assembly",
+            "Federal Ministry of Education"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 85,
+          "q": "Identify the adverb in this sentence: 'She sings beautifully.'",
+          "opts": [
+            "She",
+            "Sings",
+            "Beautifully",
+            "None"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 86,
+          "q": "What is the value of 7²?",
+          "opts": [
+            "14",
+            "42",
+            "49",
+            "56"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 87,
+          "q": "Which storage device uses flash memory?",
+          "opts": [
+            "USB flash drive",
+            "DVD",
+            "Magnetic tape",
+            "Floppy disk"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 88,
+          "q": "What is the primary responsibility of the Nigerian National Assembly?",
+          "opts": [
+            "Conduct elections",
+            "Make federal laws",
+            "Interpret court judgments",
+            "Print currency"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 89,
+          "q": "Choose the antonym of 'Victory'.",
+          "opts": [
+            "Success",
+            "Triumph",
+            "Defeat",
+            "Achievement"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 90,
+          "q": "If a book costs ₦2,500 after a 20% discount, what was its original price?",
+          "opts": [
+            "₦2,800",
+            "₦3,000",
+            "₦3,125",
+            "₦3,500"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 91,
+          "q": "Which of these is an example of two-factor authentication?",
+          "opts": [
+            "Using two usernames",
+            "Using a password and a one-time code",
+            "Using the same password twice",
+            "Changing a username"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 92,
+          "q": "Which Nigerian body is responsible for enforcing laws against corruption?",
+          "opts": [
+            "EFCC",
+            "INEC",
+            "NIMC",
+            "FRSC"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 93,
+          "q": "Complete the sentence: If I _____ rich, I would travel around the world.",
+          "opts": [
+            "am",
+            "was",
+            "were",
+            "be"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 94,
+          "q": "What is the sum of the first five positive integers?",
+          "opts": [
+            "10",
+            "15",
+            "20",
+            "25"
+          ],
+          "ans": 1,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 95,
+          "q": "What does DNS do on a computer network?",
+          "opts": [
+            "Translates domain names into IP addresses",
+            "Deletes computer files",
+            "Encrypts all documents",
+            "Increases processor speed"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 96,
+          "q": "Which body is responsible for issuing Nigerian international passports?",
+          "opts": [
+            "INEC",
+            "Nigeria Immigration Service",
+            "Nigerian Police Force",
+            "Central Bank of Nigeria"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 97,
+          "q": "Choose the correct passive form: 'The boy kicked the ball.'",
+          "opts": [
+            "The ball kicked the boy.",
+            "The ball was kicked by the boy.",
+            "The boy was kicked by the ball.",
+            "The ball is kicking the boy."
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 98,
+          "q": "A number increased by 25% becomes 100. What was the original number?",
+          "opts": [
+            "75",
+            "80",
+            "85",
+            "90"
+          ],
+          "ans": 1,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 99,
+          "q": "Which keyboard shortcut is commonly used to copy selected text?",
+          "opts": [
+            "Ctrl + X",
+            "Ctrl + V",
+            "Ctrl + C",
+            "Ctrl + Z"
+          ],
+          "ans": 2,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 100,
+          "q": "What is the supreme law of Nigeria?",
+          "opts": [
+            "Electoral Act",
+            "Nigerian Constitution",
+            "Civil Service Rules",
+            "National Policy on Education"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        }
+      ]
+    },
+    {
+      "name": "Session 2",
+      "duration": 30,
+      "questions": [
+        {
+          "id": 1,
+          "q": "Which Nigerian institution is responsible for issuing the National Identification Number (NIN)?",
+          "opts": [
+            "INEC",
+            "National Identity Management Commission",
+            "Central Bank of Nigeria",
+            "Nigeria Immigration Service"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 2,
+          "q": "Choose the word nearest in meaning to 'Meticulous'.",
+          "opts": [
+            "Careless",
+            "Thorough",
+            "Impatient",
+            "Confused"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 3,
+          "q": "Calculate: 18 × 15.",
+          "opts": [
+            "250",
+            "260",
+            "270",
+            "280"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 4,
+          "q": "Which component stores data permanently, even when the computer is switched off?",
+          "opts": [
+            "RAM",
+            "Cache",
+            "Register",
+            "Hard drive"
+          ],
+          "ans": 3,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 5,
+          "q": "Which arm of government makes laws in Nigeria?",
+          "opts": [
+            "Executive",
+            "Legislature",
+            "Judiciary",
+            "Civil Service"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 6,
+          "q": "Choose the antonym of 'Transparent'.",
+          "opts": [
+            "Clear",
+            "Visible",
+            "Opaque",
+            "Bright"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 7,
+          "q": "What is ⅗ of 250?",
+          "opts": [
+            "100",
+            "125",
+            "150",
+            "175"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 8,
+          "q": "Which protocol is commonly used to transfer files between computers?",
+          "opts": [
+            "FTP",
+            "SMTP",
+            "DNS",
+            "DHCP"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 9,
+          "q": "How many local government areas are in Nigeria?",
+          "opts": [
+            "360",
+            "774",
+            "768",
+            "109"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 10,
+          "q": "Choose the correctly spelt word.",
+          "opts": [
+            "Maintanance",
+            "Maintenance",
+            "Maintenence",
+            "Maintinance"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 11,
+          "q": "A shopkeeper sells an item for ₦7,200 at a profit of 20%. What was the cost price?",
+          "opts": [
+            "₦5,600",
+            "₦6,000",
+            "₦6,200",
+            "₦6,500"
+          ],
+          "ans": 1,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 12,
+          "q": "Which of these is an example of system software?",
+          "opts": [
+            "Microsoft Word",
+            "Windows",
+            "CorelDRAW",
+            "PowerPoint"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 13,
+          "q": "What is the official currency of Nigeria?",
+          "opts": [
+            "Cedi",
+            "Naira",
+            "Shilling",
+            "Rand"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 14,
+          "q": "Complete the sentence: The students, together with their teacher, _____ attending the event.",
+          "opts": [
+            "is",
+            "was",
+            "are",
+            "has"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 15,
+          "q": "Find the next number: 3, 6, 12, 24, __.",
+          "opts": [
+            "36",
+            "42",
+            "48",
+            "54"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 16,
+          "q": "Which device converts a paper document into a digital image?",
+          "opts": [
+            "Printer",
+            "Scanner",
+            "Speaker",
+            "Projector"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 17,
+          "q": "Which Nigerian body is responsible for conducting elections?",
+          "opts": [
+            "EFCC",
+            "INEC",
+            "NIMC",
+            "FRSC"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 18,
+          "q": "Choose the word nearest in meaning to 'Obsolete'.",
+          "opts": [
+            "Modern",
+            "Outdated",
+            "Useful",
+            "Popular"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 19,
+          "q": "What is the area of a triangle with a base of 12 cm and a height of 8 cm?",
+          "opts": [
+            "40 cm²",
+            "48 cm²",
+            "60 cm²",
+            "96 cm²"
+          ],
+          "ans": 1,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 20,
+          "q": "What does the abbreviation IP stand for in computer networking?",
+          "opts": [
+            "Internet Protocol",
+            "Internal Program",
+            "Information Process",
+            "Interface Port"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 21,
+          "q": "In which year did Nigeria gain independence?",
+          "opts": [
+            "1957",
+            "1960",
+            "1963",
+            "1966"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 22,
+          "q": "Identify the adjective in this sentence: 'The intelligent girl solved the problem.'",
+          "opts": [
+            "Girl",
+            "Solved",
+            "Intelligent",
+            "Problem"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 23,
+          "q": "Solve: 4x - 7 = 21.",
+          "opts": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 24,
+          "q": "Which of these is a database management system?",
+          "opts": [
+            "MySQL",
+            "Microsoft Paint",
+            "VLC Player",
+            "Google Chrome"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 25,
+          "q": "Which institution is responsible for prosecuting many federal financial crimes in Nigeria?",
+          "opts": [
+            "EFCC",
+            "INEC",
+            "NIMC",
+            "NERC"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 26,
+          "q": "Choose the correct meaning of the idiom 'A blessing in disguise'.",
+          "opts": [
+            "A hidden problem",
+            "Something good that initially seemed bad",
+            "An obvious success",
+            "An unexpected punishment"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 27,
+          "q": "Convert ⅝ to a percentage.",
+          "opts": [
+            "50%",
+            "60%",
+            "62.5%",
+            "80%"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 28,
+          "q": "What is the primary function of an operating system?",
+          "opts": [
+            "Manage computer hardware and software resources",
+            "Design websites only",
+            "Print documents only",
+            "Create internet connections only"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 29,
+          "q": "Which Nigerian body is responsible for maintaining law and order through policing?",
+          "opts": [
+            "INEC",
+            "Nigerian Police Force",
+            "Central Bank of Nigeria",
+            "National Assembly"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 30,
+          "q": "Choose the correct word: The principal gave us useful _____.",
+          "opts": [
+            "Advices",
+            "Advice",
+            "An advice",
+            "Advises"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 31,
+          "q": "A vehicle covers 240 km in 4 hours. What is its average speed?",
+          "opts": [
+            "40 km/h",
+            "50 km/h",
+            "60 km/h",
+            "80 km/h"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 32,
+          "q": "Which memory is generally faster and smaller than RAM and is located close to the processor?",
+          "opts": [
+            "Hard disk",
+            "Cache memory",
+            "DVD",
+            "Flash drive"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 33,
+          "q": "What is the minimum age required to contest for the office of President of Nigeria under the 1999 Constitution as amended?",
+          "opts": [
+            "30 years",
+            "35 years",
+            "40 years",
+            "45 years"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 34,
+          "q": "Choose the antonym of 'Hostile'.",
+          "opts": [
+            "Aggressive",
+            "Unfriendly",
+            "Friendly",
+            "Violent"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 35,
+          "q": "Find the median of 3, 7, 9, 12 and 15.",
+          "opts": [
+            "7",
+            "9",
+            "10",
+            "12"
+          ],
+          "ans": 1,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 36,
+          "q": "Which of these is used to protect a computer network from unauthorised access?",
+          "opts": [
+            "Firewall",
+            "Spreadsheet",
+            "Text editor",
+            "Media player"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 37,
+          "q": "What is the capital of Kano State?",
+          "opts": [
+            "Dutse",
+            "Katsina",
+            "Kano",
+            "Zaria"
+          ],
+          "ans": 2,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 38,
+          "q": "Choose the correct sentence.",
+          "opts": [
+            "Each of the players have a uniform.",
+            "Each of the players has a uniform.",
+            "Each players has a uniform.",
+            "Each of players have uniform."
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 39,
+          "q": "What is the value of 2³ + 3²?",
+          "opts": [
+            "13",
+            "15",
+            "17",
+            "19"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 40,
+          "q": "Which of these is a valid example of an email address?",
+          "opts": [
+            "user.example.com",
+            "user@example.com",
+            "user@example",
+            "user@.com"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 41,
+          "q": "Which Nigerian institution is responsible for regulating the country's banking system?",
+          "opts": [
+            "INEC",
+            "Central Bank of Nigeria",
+            "FRSC",
+            "Nigerian Ports Authority"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 42,
+          "q": "Choose the word nearest in meaning to 'Commence'.",
+          "opts": [
+            "Finish",
+            "Begin",
+            "Delay",
+            "Cancel"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 43,
+          "q": "If 8 pens cost ₦1,200, how much will 15 pens cost at the same rate?",
+          "opts": [
+            "₦1,800",
+            "₦2,000",
+            "₦2,250",
+            "₦2,500"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 44,
+          "q": "What is the purpose of a computer backup?",
+          "opts": [
+            "To create a copy of data for recovery",
+            "To increase monitor size",
+            "To remove the operating system",
+            "To slow down the processor"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 45,
+          "q": "Which document officially contains the fundamental laws of Nigeria?",
+          "opts": [
+            "Electoral manifesto",
+            "Constitution",
+            "Annual budget",
+            "Civil service circular"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 46,
+          "q": "Identify the verb in this sentence: 'The children played outside.'",
+          "opts": [
+            "Children",
+            "The",
+            "Played",
+            "Outside"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 47,
+          "q": "A trader makes a 15% profit on an item bought for ₦8,000. What is the selling price?",
+          "opts": [
+            "₦8,800",
+            "₦9,000",
+            "₦9,200",
+            "₦9,500"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 48,
+          "q": "Which of these is an example of a search engine?",
+          "opts": [
+            "Google",
+            "Windows",
+            "Linux",
+            "Microsoft Word"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 49,
+          "q": "What is the official name of Nigeria's legislature?",
+          "opts": [
+            "National Assembly",
+            "Federal Parliament Council",
+            "National Executive Council",
+            "Supreme Legislative Court"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 50,
+          "q": "Choose the correct plural of 'Phenomenon'.",
+          "opts": [
+            "Phenomenons",
+            "Phenomena",
+            "Phenomenas",
+            "Phenomenon"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 51,
+          "q": "What is the least common multiple of 6 and 8?",
+          "opts": [
+            "12",
+            "18",
+            "24",
+            "48"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 52,
+          "q": "Which of these is an example of open-source operating system software?",
+          "opts": [
+            "Linux",
+            "Microsoft Windows",
+            "Microsoft Office",
+            "Adobe Photoshop"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 53,
+          "q": "Which organisation is responsible for managing Nigeria's external foreign policy?",
+          "opts": [
+            "Federal Ministry of Foreign Affairs",
+            "INEC",
+            "Federal Road Safety Corps",
+            "National Population Commission"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 54,
+          "q": "Choose the antonym of 'Scarce'.",
+          "opts": [
+            "Rare",
+            "Limited",
+            "Abundant",
+            "Insufficient"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 55,
+          "q": "A sum of ₦12,000 is divided in the ratio 1:2:3. What is the largest share?",
+          "opts": [
+            "₦2,000",
+            "₦4,000",
+            "₦6,000",
+            "₦8,000"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 56,
+          "q": "What does USB stand for?",
+          "opts": [
+            "Universal Serial Bus",
+            "United System Board",
+            "Universal Storage Base",
+            "User Service Band"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 57,
+          "q": "Which Nigerian agency is responsible for regulating food and drug products?",
+          "opts": [
+            "NAFDAC",
+            "INEC",
+            "NIMC",
+            "NCC"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 58,
+          "q": "Choose the correct word: The new policy will _____ everyone.",
+          "opts": [
+            "Affect",
+            "Effect",
+            "Affection",
+            "Effective"
+          ],
+          "ans": 0,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 59,
+          "q": "Calculate: 1.25 × 80.",
+          "opts": [
+            "80",
+            "90",
+            "100",
+            "120"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 60,
+          "q": "Which type of malware can replicate itself and spread across networks without attaching to another program?",
+          "opts": [
+            "Worm",
+            "Adware",
+            "Cookie",
+            "Firewall"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 61,
+          "q": "Which Nigerian state is commonly known as the 'Centre of Excellence'?",
+          "opts": [
+            "Kano",
+            "Lagos",
+            "Oyo",
+            "Rivers"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 62,
+          "q": "Choose the correct completion: No sooner had he arrived _____ it started raining.",
+          "opts": [
+            "when",
+            "than",
+            "then",
+            "while"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 63,
+          "q": "What is the probability of getting a head when a fair coin is tossed once?",
+          "opts": [
+            "0",
+            "¼",
+            "½",
+            "1"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 64,
+          "q": "Which network device connects different computer networks and directs data between them?",
+          "opts": [
+            "Router",
+            "Keyboard",
+            "Monitor",
+            "Scanner"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 65,
+          "q": "What is the main purpose of a voter's card in an election?",
+          "opts": [
+            "To serve as proof of voter registration and eligibility identification",
+            "To replace a national passport",
+            "To register a political party",
+            "To appoint election officials"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 66,
+          "q": "Choose the word nearest in meaning to 'Inevitable'.",
+          "opts": [
+            "Avoidable",
+            "Uncertain",
+            "Unavoidable",
+            "Impossible"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 67,
+          "q": "Find the simple interest on ₦15,000 at 8% per annum for 3 years.",
+          "opts": [
+            "₦2,400",
+            "₦3,000",
+            "₦3,600",
+            "₦4,000"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 68,
+          "q": "Which keyboard shortcut is commonly used to undo the last action?",
+          "opts": [
+            "Ctrl + C",
+            "Ctrl + V",
+            "Ctrl + Z",
+            "Ctrl + P"
+          ],
+          "ans": 2,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 69,
+          "q": "Which Nigerian agency is responsible for regulating telecommunications?",
+          "opts": [
+            "NCC",
+            "INEC",
+            "EFCC",
+            "NEMA"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 70,
+          "q": "Choose the correct sentence.",
+          "opts": [
+            "The news are interesting.",
+            "The news is interesting.",
+            "The news were interesting.",
+            "The news have interesting."
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 71,
+          "q": "What is the perimeter of a rectangle with length 14 cm and width 6 cm?",
+          "opts": [
+            "20 cm",
+            "28 cm",
+            "40 cm",
+            "84 cm"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 72,
+          "q": "Which of these is used to uniquely identify a device on an IP network?",
+          "opts": [
+            "IP address",
+            "Screen resolution",
+            "File extension",
+            "Keyboard layout"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 73,
+          "q": "Which Nigerian institution is responsible for managing the country's national parks?",
+          "opts": [
+            "Nigeria National Parks Service",
+            "INEC",
+            "Nigerian Railway Corporation",
+            "NIMC"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 74,
+          "q": "Choose the antonym of 'Compulsory'.",
+          "opts": [
+            "Mandatory",
+            "Optional",
+            "Necessary",
+            "Required"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 75,
+          "q": "If 40% of a number is 96, what is the number?",
+          "opts": [
+            "200",
+            "220",
+            "240",
+            "260"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 76,
+          "q": "What is the purpose of encryption?",
+          "opts": [
+            "To convert information into a protected form",
+            "To delete all data",
+            "To increase screen brightness",
+            "To format a hard drive"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 77,
+          "q": "Which Nigerian state is home to the city of Ibadan?",
+          "opts": [
+            "Osun",
+            "Oyo",
+            "Ogun",
+            "Ekiti"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 78,
+          "q": "Choose the correct meaning of the phrase 'To spill the beans'.",
+          "opts": [
+            "To waste food",
+            "To reveal a secret",
+            "To make a mistake",
+            "To cause an accident"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 79,
+          "q": "What is the value of 15% of 640?",
+          "opts": [
+            "86",
+            "90",
+            "96",
+            "106"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 80,
+          "q": "Which of these is a common image file format?",
+          "opts": [
+            ".mp3",
+            ".jpg",
+            ".exe",
+            ".xlsx"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 81,
+          "q": "What is the capital of the Federal Republic of Nigeria?",
+          "opts": [
+            "Lagos",
+            "Abuja",
+            "Kaduna",
+            "Port Harcourt"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 82,
+          "q": "Choose the correct word: The manager asked us to _____ the report before Friday.",
+          "opts": [
+            "Submit",
+            "Submits",
+            "Submitted",
+            "Submitting"
+          ],
+          "ans": 0,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 83,
+          "q": "A class has 18 boys and 12 girls. What percentage of the class are girls?",
+          "opts": [
+            "30%",
+            "35%",
+            "40%",
+            "45%"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 84,
+          "q": "What is phishing?",
+          "opts": [
+            "A method of cooling computers",
+            "A fraudulent attempt to obtain sensitive information",
+            "A way to increase internet speed",
+            "A type of computer printer"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 85,
+          "q": "Which Nigerian agency is responsible for emergency management and disaster coordination?",
+          "opts": [
+            "NEMA",
+            "INEC",
+            "NCC",
+            "NIMC"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 86,
+          "q": "Choose the word nearest in meaning to 'Benevolent'.",
+          "opts": [
+            "Cruel",
+            "Kind",
+            "Selfish",
+            "Angry"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 87,
+          "q": "What is the next number in the sequence: 1, 4, 9, 16, 25, __?",
+          "opts": [
+            "30",
+            "32",
+            "36",
+            "49"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 88,
+          "q": "Which of these is an example of a relational database?",
+          "opts": [
+            "MySQL",
+            "JPEG",
+            "MP3",
+            "HTML"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 89,
+          "q": "Which Nigerian institution is responsible for managing the national electricity regulatory framework?",
+          "opts": [
+            "Nigerian Electricity Regulatory Commission",
+            "INEC",
+            "NIMC",
+            "Federal Road Safety Corps"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 90,
+          "q": "Choose the correctly punctuated sentence.",
+          "opts": [
+            "Although it was late we continued working.",
+            "Although it was late, we continued working.",
+            "Although, it was late we continued working.",
+            "Although it was late we, continued working."
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 91,
+          "q": "If the ratio of red balls to blue balls is 3:5 and there are 40 balls altogether, how many are blue?",
+          "opts": [
+            "15",
+            "20",
+            "25",
+            "30"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 92,
+          "q": "What does the abbreviation BIOS stand for?",
+          "opts": [
+            "Basic Input/Output System",
+            "Binary Internet Operating Service",
+            "Built-in Internal Online Storage",
+            "Basic Integrated Operating Software"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 93,
+          "q": "Which Nigerian institution is responsible for administering federal taxes and collecting revenue due to the Federal Government?",
+          "opts": [
+            "Nigeria Revenue Service",
+            "Independent National Electoral Commission",
+            "Nigerian Ports Authority",
+            "National Population Commission"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 94,
+          "q": "Choose the antonym of 'Artificial'.",
+          "opts": [
+            "Synthetic",
+            "Manufactured",
+            "Natural",
+            "Imitation"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 95,
+          "q": "A tank holds 500 litres of water. If 35% is used, how many litres remain?",
+          "opts": [
+            "150 litres",
+            "175 litres",
+            "300 litres",
+            "325 litres"
+          ],
+          "ans": 3,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 96,
+          "q": "Which technology allows devices to communicate wirelessly over short distances?",
+          "opts": [
+            "Bluetooth",
+            "HDMI",
+            "VGA",
+            "Ethernet cable"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 97,
+          "q": "Which of these is a major function of the Nigerian Electoral Act?",
+          "opts": [
+            "To regulate the conduct of elections",
+            "To set school examination questions",
+            "To control commercial bank interest rates",
+            "To issue international passports"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 98,
+          "q": "Choose the correct completion: Had I known about the meeting, I _____ attended.",
+          "opts": [
+            "Will have",
+            "Would have",
+            "Would",
+            "Had"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 99,
+          "q": "What is the sum of the interior angles of a triangle?",
+          "opts": [
+            "90 degrees",
+            "180 degrees",
+            "270 degrees",
+            "360 degrees"
+          ],
+          "ans": 1,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 100,
+          "q": "In a computer network, what is the main function of a switch?",
+          "opts": [
+            "Connect devices within a local network and forward data to the intended device",
+            "Convert digital signals into printed documents",
+            "Store all files permanently",
+            "Protect a computer from physical damage"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        }
+      ]
+    },
+    {
+      "name": "Session 3",
+      "duration": 30,
+      "questions": [
+        {
+          "id": 1,
+          "q": "Which arm of government is responsible for interpreting laws in Nigeria?",
+          "opts": [
+            "Executive",
+            "Legislature",
+            "Judiciary",
+            "Civil Service"
+          ],
+          "ans": 2,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 2,
+          "q": "Choose the word closest in meaning to 'Abundant'.",
+          "opts": [
+            "Scarce",
+            "Plentiful",
+            "Empty",
+            "Limited"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 3,
+          "q": "What is 35% of 200?",
+          "opts": [
+            "50",
+            "60",
+            "70",
+            "80"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 4,
+          "q": "Which of the following is an example of an operating system?",
+          "opts": [
+            "Microsoft Word",
+            "Windows",
+            "Google Chrome",
+            "Adobe Photoshop"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 5,
+          "q": "What is the capital city of Kano State?",
+          "opts": [
+            "Kaduna",
+            "Katsina",
+            "Kano",
+            "Dutse"
+          ],
+          "ans": 2,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 6,
+          "q": "Choose the correctly spelt word.",
+          "opts": [
+            "Accomodation",
+            "Acommodation",
+            "Accommodation",
+            "Acomodation"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 7,
+          "q": "Simplify: 48 ÷ 6 × 2.",
+          "opts": [
+            "4",
+            "8",
+            "12",
+            "16"
+          ],
+          "ans": 3,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 8,
+          "q": "Which device is primarily used to enter text into a computer?",
+          "opts": [
+            "Monitor",
+            "Keyboard",
+            "Speaker",
+            "Projector"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 9,
+          "q": "What is the main purpose of an election?",
+          "opts": [
+            "To appoint judges",
+            "To choose representatives or leaders",
+            "To write the national budget",
+            "To enforce court judgments"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 10,
+          "q": "Choose the opposite of 'Expand'.",
+          "opts": [
+            "Increase",
+            "Enlarge",
+            "Contract",
+            "Extend"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 11,
+          "q": "A trader buys an item for ₦4,000 and sells it for ₦5,000. What is the profit percentage?",
+          "opts": [
+            "20%",
+            "25%",
+            "30%",
+            "40%"
+          ],
+          "ans": 1,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 12,
+          "q": "What does URL stand for?",
+          "opts": [
+            "Universal Record Link",
+            "Uniform Resource Locator",
+            "United Reference Location",
+            "Uniform Retrieval Link"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 13,
+          "q": "Which document contains the fundamental laws of Nigeria?",
+          "opts": [
+            "Electoral Act",
+            "National Budget",
+            "Constitution",
+            "Civil Service Handbook"
+          ],
+          "ans": 2,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 14,
+          "q": "Choose the correct sentence.",
+          "opts": [
+            "She go to school every day.",
+            "She goes to school every day.",
+            "She going to school every day.",
+            "She gone to school every day."
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 15,
+          "q": "Find the average of 12, 18, 20 and 30.",
+          "opts": [
+            "18",
+            "19",
+            "20",
+            "22"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 16,
+          "q": "Which of these is a web browser?",
+          "opts": [
+            "Linux",
+            "Mozilla Firefox",
+            "Microsoft Excel",
+            "MySQL"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 17,
+          "q": "Which Nigerian institution is responsible for conducting federal and state elections?",
+          "opts": [
+            "NCC",
+            "INEC",
+            "NBS",
+            "EFCC"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 18,
+          "q": "Choose the word closest in meaning to 'Cautious'.",
+          "opts": [
+            "Careful",
+            "Careless",
+            "Angry",
+            "Confused"
+          ],
+          "ans": 0,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 19,
+          "q": "If x + 9 = 23, what is x?",
+          "opts": [
+            "12",
+            "13",
+            "14",
+            "15"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 20,
+          "q": "Which storage device normally uses flash memory?",
+          "opts": [
+            "DVD",
+            "USB flash drive",
+            "Magnetic tape",
+            "Floppy disk"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 21,
+          "q": "How many geopolitical zones does Nigeria have?",
+          "opts": [
+            "Four",
+            "Five",
+            "Six",
+            "Seven"
+          ],
+          "ans": 2,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 22,
+          "q": "Identify the noun in this sentence: 'The teacher explained the lesson.'",
+          "opts": [
+            "Explained",
+            "The",
+            "Teacher",
+            "Lesson"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 23,
+          "q": "Convert 0.75 to a fraction in its simplest form.",
+          "opts": [
+            "1/2",
+            "2/3",
+            "3/4",
+            "4/5"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 24,
+          "q": "What is the main function of a computer's CPU?",
+          "opts": [
+            "Display images",
+            "Process instructions and data",
+            "Print documents",
+            "Store files permanently"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 25,
+          "q": "Which body is responsible for making laws at the federal level in Nigeria?",
+          "opts": [
+            "National Assembly",
+            "Supreme Court",
+            "Federal Executive Council",
+            "INEC"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 26,
+          "q": "Choose the correct plural form of 'Analysis'.",
+          "opts": [
+            "Analysises",
+            "Analyses",
+            "Analysis",
+            "Analys"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 27,
+          "q": "What is the perimeter of a rectangle with length 12 cm and width 5 cm?",
+          "opts": [
+            "17 cm",
+            "30 cm",
+            "34 cm",
+            "60 cm"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 28,
+          "q": "Which of these is an example of an input device?",
+          "opts": [
+            "Printer",
+            "Monitor",
+            "Scanner",
+            "Speaker"
+          ],
+          "ans": 2,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 29,
+          "q": "What is the currency used in Nigeria?",
+          "opts": [
+            "Cedi",
+            "Naira",
+            "Dalasi",
+            "Shilling"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 30,
+          "q": "Choose the opposite of 'Generous'.",
+          "opts": [
+            "Kind",
+            "Selfish",
+            "Helpful",
+            "Friendly"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 31,
+          "q": "A vehicle travels 180 km in 3 hours. What is its average speed?",
+          "opts": [
+            "50 km/h",
+            "55 km/h",
+            "60 km/h",
+            "65 km/h"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 32,
+          "q": "Which protocol is commonly used to transfer web pages securely?",
+          "opts": [
+            "HTTP",
+            "HTTPS",
+            "FTP",
+            "SMTP"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 33,
+          "q": "Which Nigerian body is responsible for maintaining monetary and price stability?",
+          "opts": [
+            "Central Bank of Nigeria",
+            "Federal Ministry of Education",
+            "Nigerian Ports Authority",
+            "National Population Commission"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 34,
+          "q": "Complete the analogy: Bird is to fly as fish is to ____.",
+          "opts": [
+            "Run",
+            "Swim",
+            "Crawl",
+            "Jump"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 35,
+          "q": "What is the simple interest on ₦10,000 at 5% per annum for 2 years?",
+          "opts": [
+            "₦500",
+            "₦750",
+            "₦1,000",
+            "₦1,500"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 36,
+          "q": "What is the purpose of antivirus software?",
+          "opts": [
+            "Increase screen brightness",
+            "Detect and help remove malicious software",
+            "Create spreadsheets",
+            "Improve typing speed"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 37,
+          "q": "Which ocean lies to the south of Nigeria?",
+          "opts": [
+            "Indian Ocean",
+            "Pacific Ocean",
+            "Atlantic Ocean",
+            "Arctic Ocean"
+          ],
+          "ans": 2,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 38,
+          "q": "Choose the correct past tense of 'Teach'.",
+          "opts": [
+            "Teached",
+            "Taught",
+            "Teaching",
+            "Teaches"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 39,
+          "q": "If 5 notebooks cost ₦1,500, how much will 8 notebooks cost at the same rate?",
+          "opts": [
+            "₦2,000",
+            "₦2,200",
+            "₦2,400",
+            "₦2,500"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 40,
+          "q": "Which file extension is commonly used for a Microsoft Excel workbook?",
+          "opts": [
+            ".docx",
+            ".pptx",
+            ".xlsx",
+            ".jpg"
+          ],
+          "ans": 2,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 41,
+          "q": "Which institution is responsible for managing Nigeria's national population census?",
+          "opts": [
+            "National Population Commission",
+            "INEC",
+            "Nigerian Customs Service",
+            "Nigerian Police Force"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 42,
+          "q": "Choose the word closest in meaning to 'Brief'.",
+          "opts": [
+            "Short",
+            "Lengthy",
+            "Complex",
+            "Unclear"
+          ],
+          "ans": 0,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 43,
+          "q": "Calculate: 3/5 + 1/5.",
+          "opts": [
+            "2/5",
+            "3/10",
+            "4/5",
+            "1"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 44,
+          "q": "What does RAM stand for?",
+          "opts": [
+            "Read Access Memory",
+            "Random Access Memory",
+            "Rapid Application Module",
+            "Remote Access Machine"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 45,
+          "q": "Which of these is a fundamental responsibility of citizens in a democracy?",
+          "opts": [
+            "Ignoring the law",
+            "Obeying lawful rules and regulations",
+            "Preventing others from voting",
+            "Rejecting all public services"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 46,
+          "q": "Identify the adjective in this sentence: 'The diligent student passed.'",
+          "opts": [
+            "Student",
+            "Passed",
+            "Diligent",
+            "The"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 47,
+          "q": "What is the area of a square with a side length of 9 cm?",
+          "opts": [
+            "18 cm²",
+            "36 cm²",
+            "72 cm²",
+            "81 cm²"
+          ],
+          "ans": 3,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 48,
+          "q": "Which of the following is used to connect multiple computers in a local area network?",
+          "opts": [
+            "Network switch",
+            "Microphone",
+            "Projector",
+            "Plotter"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 49,
+          "q": "What is the name of Nigeria's capital city?",
+          "opts": [
+            "Lagos",
+            "Abuja",
+            "Ibadan",
+            "Enugu"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 50,
+          "q": "Choose the correct sentence.",
+          "opts": [
+            "Neither of the boys are ready.",
+            "Neither of the boys is ready.",
+            "Neither of the boys were ready.",
+            "Neither of the boys be ready."
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 51,
+          "q": "If 2x = 36, what is the value of x?",
+          "opts": [
+            "16",
+            "17",
+            "18",
+            "19"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 52,
+          "q": "Which of these is a database management system?",
+          "opts": [
+            "MySQL",
+            "PowerPoint",
+            "Paint",
+            "Notepad"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 53,
+          "q": "Which Nigerian institution is responsible for enforcing laws and maintaining public order?",
+          "opts": [
+            "Nigerian Police Force",
+            "INEC",
+            "Nigerian Meteorological Agency",
+            "National Library of Nigeria"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 54,
+          "q": "Choose the opposite of 'Ancient'.",
+          "opts": [
+            "Old",
+            "Historic",
+            "Modern",
+            "Traditional"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 55,
+          "q": "Express 3:4 as a fraction.",
+          "opts": [
+            "3/4",
+            "4/3",
+            "3/7",
+            "4/7"
+          ],
+          "ans": 0,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 56,
+          "q": "What is phishing?",
+          "opts": [
+            "A method of compressing files",
+            "A fraudulent attempt to obtain sensitive information",
+            "A way to improve internet speed",
+            "A type of computer monitor"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 57,
+          "q": "Which of the following is a major function of the legislature?",
+          "opts": [
+            "Making laws",
+            "Interpreting laws",
+            "Conducting criminal investigations",
+            "Managing private businesses"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 58,
+          "q": "Choose the correct word to complete the sentence: 'The information ____ accurate.'",
+          "opts": [
+            "Are",
+            "Were",
+            "Is",
+            "Have"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 59,
+          "q": "What is 15 squared?",
+          "opts": [
+            "125",
+            "200",
+            "225",
+            "250"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 60,
+          "q": "Which keyboard shortcut is commonly used to copy selected text in Windows?",
+          "opts": [
+            "Ctrl + X",
+            "Ctrl + C",
+            "Ctrl + V",
+            "Ctrl + Z"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 61,
+          "q": "What is the official language used for most federal government business in Nigeria?",
+          "opts": [
+            "Hausa",
+            "Yoruba",
+            "English",
+            "Igbo"
+          ],
+          "ans": 2,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 62,
+          "q": "Choose the word closest in meaning to 'Reluctant'.",
+          "opts": [
+            "Unwilling",
+            "Excited",
+            "Certain",
+            "Carefree"
+          ],
+          "ans": 0,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 63,
+          "q": "A class has 40 students. If 60% are girls, how many girls are in the class?",
+          "opts": [
+            "20",
+            "22",
+            "24",
+            "26"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 64,
+          "q": "Which of these is an example of cloud storage?",
+          "opts": [
+            "Google Drive",
+            "A computer keyboard",
+            "A DVD player",
+            "A printer"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 65,
+          "q": "Which body is responsible for conducting elections into local government councils in Nigeria?",
+          "opts": [
+            "INEC alone",
+            "State Independent Electoral Commission",
+            "National Assembly",
+            "Central Bank of Nigeria"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 66,
+          "q": "Choose the correct indirect speech: He said, 'I am tired.'",
+          "opts": [
+            "He said that I am tired.",
+            "He said that he was tired.",
+            "He says that he tired.",
+            "He said he is tiring."
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 67,
+          "q": "Find the next number in the sequence: 3, 6, 12, 24, __.",
+          "opts": [
+            "30",
+            "36",
+            "42",
+            "48"
+          ],
+          "ans": 3,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 68,
+          "q": "What is the main purpose of a firewall in a computer network?",
+          "opts": [
+            "To cool the computer",
+            "To monitor and control network traffic",
+            "To increase storage capacity",
+            "To create presentation slides"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 69,
+          "q": "Which of these is a renewable source of energy?",
+          "opts": [
+            "Coal",
+            "Petroleum",
+            "Solar energy",
+            "Natural gas"
+          ],
+          "ans": 2,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 70,
+          "q": "Choose the correct preposition: 'She is interested ____ science.'",
+          "opts": [
+            "On",
+            "At",
+            "In",
+            "For"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 71,
+          "q": "What is the value of 7 × (8 + 2)?",
+          "opts": [
+            "56",
+            "60",
+            "70",
+            "80"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 72,
+          "q": "Which number system uses only 0 and 1?",
+          "opts": [
+            "Decimal",
+            "Octal",
+            "Binary",
+            "Hexadecimal"
+          ],
+          "ans": 2,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 73,
+          "q": "Which branch of government is responsible for implementing public policies?",
+          "opts": [
+            "Judiciary",
+            "Executive",
+            "Legislature",
+            "Electoral Commission"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 74,
+          "q": "Choose the correct comparative form of 'Good'.",
+          "opts": [
+            "Gooder",
+            "More good",
+            "Best",
+            "Better"
+          ],
+          "ans": 3,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 75,
+          "q": "A number is increased from 80 to 100. What is the percentage increase?",
+          "opts": [
+            "20%",
+            "25%",
+            "30%",
+            "40%"
+          ],
+          "ans": 1,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 76,
+          "q": "Which of these is an example of application software?",
+          "opts": [
+            "Windows 11",
+            "Linux kernel",
+            "Microsoft Word",
+            "BIOS"
+          ],
+          "ans": 2,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 77,
+          "q": "What is the primary purpose of the National Assembly in Nigeria?",
+          "opts": [
+            "To make federal laws",
+            "To conduct the national census",
+            "To manage elections",
+            "To appoint all state governors"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 78,
+          "q": "Identify the adverb in this sentence: 'The athlete ran quickly.'",
+          "opts": [
+            "Athlete",
+            "Ran",
+            "Quickly",
+            "The"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 79,
+          "q": "What is the lowest common multiple (LCM) of 6 and 8?",
+          "opts": [
+            "12",
+            "18",
+            "24",
+            "48"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 80,
+          "q": "Which of these is a strong password?",
+          "opts": [
+            "12345678",
+            "password",
+            "Kadiya",
+            "T9#mP2!vQ7"
+          ],
+          "ans": 3,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 81,
+          "q": "Which Nigerian city was the country's capital before Abuja?",
+          "opts": [
+            "Kano",
+            "Lagos",
+            "Kaduna",
+            "Port Harcourt"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 82,
+          "q": "Choose the word closest in meaning to 'Transparent'.",
+          "opts": [
+            "Clear",
+            "Hidden",
+            "Difficult",
+            "Uncertain"
+          ],
+          "ans": 0,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 83,
+          "q": "If a worker earns ₦6,000 per day, how much will the worker earn in 15 days?",
+          "opts": [
+            "₦60,000",
+            "₦75,000",
+            "₦90,000",
+            "₦95,000"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 84,
+          "q": "What does the abbreviation IP stand for in computer networking?",
+          "opts": [
+            "Internet Protocol",
+            "Internal Program",
+            "Information Process",
+            "Integrated Platform"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 85,
+          "q": "Which of these is a responsibility of INEC?",
+          "opts": [
+            "Issuing international passports",
+            "Registering eligible voters",
+            "Managing the national currency",
+            "Operating public hospitals"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 86,
+          "q": "Choose the correct question tag: 'You are coming, ____?'",
+          "opts": [
+            "Are you",
+            "Isn't it",
+            "Aren't you",
+            "Don't you"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 87,
+          "q": "What is 144 divided by 12?",
+          "opts": [
+            "10",
+            "11",
+            "12",
+            "14"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 88,
+          "q": "Which component temporarily stores data currently being used by a computer?",
+          "opts": [
+            "RAM",
+            "Hard disk",
+            "DVD",
+            "Flash drive"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 89,
+          "q": "Which international organisation has its headquarters in New York City?",
+          "opts": [
+            "African Union",
+            "United Nations",
+            "ECOWAS",
+            "European Union"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 90,
+          "q": "Choose the correctly punctuated sentence.",
+          "opts": [
+            "Where are you going.",
+            "Where are you going?",
+            "Where are you going!",
+            "Where are you going,"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 91,
+          "q": "What is the median of 2, 5, 7, 9 and 12?",
+          "opts": [
+            "5",
+            "7",
+            "9",
+            "12"
+          ],
+          "ans": 1,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 92,
+          "q": "Which of the following is a programming language?",
+          "opts": [
+            "Python",
+            "Windows",
+            "Google Chrome",
+            "Adobe Reader"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 93,
+          "q": "Which Nigerian agency is responsible for regulating food and drug products?",
+          "opts": [
+            "NAFDAC",
+            "INEC",
+            "NCC",
+            "FRSC"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 94,
+          "q": "Complete the analogy: Doctor is to hospital as teacher is to ____.",
+          "opts": [
+            "Market",
+            "School",
+            "Airport",
+            "Bank"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 95,
+          "q": "A bag contains 3 red balls and 7 blue balls. What is the probability of selecting a red ball?",
+          "opts": [
+            "3/7",
+            "7/10",
+            "3/10",
+            "1/3"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 96,
+          "q": "What is the purpose of a backup?",
+          "opts": [
+            "To permanently delete files",
+            "To create a copy of data for recovery",
+            "To slow down a computer",
+            "To block all internet access"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 97,
+          "q": "Which of these is a major function of the Nigerian government?",
+          "opts": [
+            "Providing public services",
+            "Preventing all private businesses",
+            "Controlling every personal decision",
+            "Stopping citizens from accessing education"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 98,
+          "q": "Choose the correct word to complete the sentence: 'The students ____ their assignments yesterday.'",
+          "opts": [
+            "Submit",
+            "Submits",
+            "Submitted",
+            "Submitting"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 99,
+          "q": "If the ratio of boys to girls is 2:3 and there are 25 students, how many are girls?",
+          "opts": [
+            "10",
+            "12",
+            "15",
+            "18"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 100,
+          "q": "In a spreadsheet, what is the intersection of a row and a column called?",
+          "opts": [
+            "Table",
+            "Cell",
+            "Worksheet",
+            "Formula"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        }
+      ]
+    },
+    {
+      "name": "Session 4",
+      "duration": 30,
+      "questions": [
+        {
+          "id": 1,
+          "q": "Which institution is responsible for conducting federal elections in Nigeria?",
+          "opts": [
+            "Nigerian Police Force",
+            "INEC",
+            "National Assembly",
+            "Federal Civil Service Commission"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 2,
+          "q": "Choose the word closest in meaning to 'diligent'.",
+          "opts": [
+            "Lazy",
+            "Careless",
+            "Hardworking",
+            "Weak"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 3,
+          "q": "What is 15% of 200?",
+          "opts": [
+            "20",
+            "25",
+            "30",
+            "35"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 4,
+          "q": "Which component is commonly called the brain of a computer?",
+          "opts": [
+            "Monitor",
+            "CPU",
+            "Keyboard",
+            "Mouse"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 5,
+          "q": "What is the capital city of Nigeria?",
+          "opts": [
+            "Lagos",
+            "Kano",
+            "Abuja",
+            "Kaduna"
+          ],
+          "ans": 2,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 6,
+          "q": "Choose the correctly spelt word.",
+          "opts": [
+            "Accomodation",
+            "Accommodation",
+            "Acommodation",
+            "Acomodation"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 7,
+          "q": "Calculate 144 ÷ 12.",
+          "opts": [
+            "10",
+            "11",
+            "12",
+            "14"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 8,
+          "q": "Which of these is an example of an operating system?",
+          "opts": [
+            "Microsoft Word",
+            "Windows",
+            "Google Chrome",
+            "Adobe Photoshop"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 9,
+          "q": "What is the minimum voting age in Nigeria?",
+          "opts": [
+            "16 years",
+            "17 years",
+            "18 years",
+            "21 years"
+          ],
+          "ans": 2,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 10,
+          "q": "Choose the opposite of 'ancient'.",
+          "opts": [
+            "Old",
+            "Modern",
+            "Historic",
+            "Traditional"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 11,
+          "q": "If x + 7 = 15, find x.",
+          "opts": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 12,
+          "q": "Which device is used to produce a hard copy of a document?",
+          "opts": [
+            "Scanner",
+            "Printer",
+            "Monitor",
+            "Speaker"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 13,
+          "q": "Which arm of government interprets the law?",
+          "opts": [
+            "Executive",
+            "Legislature",
+            "Judiciary",
+            "Civil Service"
+          ],
+          "ans": 2,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 14,
+          "q": "Choose the correct plural form of 'criterion'.",
+          "opts": [
+            "Criterions",
+            "Criteria",
+            "Criterias",
+            "Criterion"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 15,
+          "q": "Find the average of 10, 20, 30 and 40.",
+          "opts": [
+            "20",
+            "25",
+            "30",
+            "35"
+          ],
+          "ans": 1,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 16,
+          "q": "What does URL stand for?",
+          "opts": [
+            "Uniform Resource Locator",
+            "Universal Record Link",
+            "Unified Resource Line",
+            "User Reference Location"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 17,
+          "q": "What is the main purpose of voter registration?",
+          "opts": [
+            "To issue driving licences",
+            "To identify eligible voters",
+            "To collect taxes",
+            "To recruit public servants"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 18,
+          "q": "Complete the analogy: Bird is to fly as fish is to ____.",
+          "opts": [
+            "Walk",
+            "Swim",
+            "Run",
+            "Crawl"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 19,
+          "q": "A trader buys an item for ₦4,000 and sells it for ₦5,000. What is the profit?",
+          "opts": [
+            "₦500",
+            "₦800",
+            "₦1,000",
+            "₦1,500"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 20,
+          "q": "Which of these is an input device?",
+          "opts": [
+            "Monitor",
+            "Printer",
+            "Keyboard",
+            "Projector"
+          ],
+          "ans": 2,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 21,
+          "q": "Which document contains the fundamental laws of Nigeria?",
+          "opts": [
+            "Electoral Act only",
+            "Constitution",
+            "Budget",
+            "National Anthem"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 22,
+          "q": "Choose the correct sentence.",
+          "opts": [
+            "She go to school every day.",
+            "She goes to school every day.",
+            "She going to school every day.",
+            "She gone to school every day."
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 23,
+          "q": "Convert 0.75 into a fraction in its simplest form.",
+          "opts": [
+            "1/2",
+            "2/3",
+            "3/4",
+            "4/5"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 24,
+          "q": "Which file extension is commonly associated with Microsoft Excel workbooks?",
+          "opts": [
+            ".docx",
+            ".xlsx",
+            ".pptx",
+            ".jpg"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 25,
+          "q": "What is the main purpose of an election?",
+          "opts": [
+            "To select representatives or leaders",
+            "To appoint every civil servant",
+            "To collect national revenue",
+            "To conduct a population census"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 26,
+          "q": "What is the meaning of the idiom 'once in a blue moon'?",
+          "opts": [
+            "Every day",
+            "Very rarely",
+            "At night",
+            "Very quickly"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 27,
+          "q": "Simplify: 3(4 + 2) - 5.",
+          "opts": [
+            "10",
+            "12",
+            "13",
+            "18"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 28,
+          "q": "What does RAM stand for?",
+          "opts": [
+            "Read Access Memory",
+            "Random Access Memory",
+            "Rapid Action Module",
+            "Run Application Memory"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 29,
+          "q": "Which body makes laws at the federal level in Nigeria?",
+          "opts": [
+            "Supreme Court",
+            "National Assembly",
+            "INEC",
+            "Federal Executive Council"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 30,
+          "q": "Choose the synonym of 'brief'.",
+          "opts": [
+            "Short",
+            "Lengthy",
+            "Complex",
+            "Difficult"
+          ],
+          "ans": 0,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 31,
+          "q": "A car travels 180 kilometres in 3 hours. What is its average speed?",
+          "opts": [
+            "40 km/h",
+            "50 km/h",
+            "60 km/h",
+            "90 km/h"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 32,
+          "q": "Which of these is a web browser?",
+          "opts": [
+            "Linux",
+            "Google Chrome",
+            "Microsoft Excel",
+            "Windows Defender"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 33,
+          "q": "Which of these is a responsibility of INEC?",
+          "opts": [
+            "Conducting national elections",
+            "Issuing international passports",
+            "Managing public hospitals",
+            "Controlling monetary policy"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 34,
+          "q": "Choose the correct past tense of 'teach'.",
+          "opts": [
+            "Teached",
+            "Taught",
+            "Teaching",
+            "Teach"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 35,
+          "q": "What is the square root of 225?",
+          "opts": [
+            "12",
+            "13",
+            "15",
+            "25"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 36,
+          "q": "Which of these is used to protect a computer network from unauthorized access?",
+          "opts": [
+            "Firewall",
+            "Spreadsheet",
+            "Compiler",
+            "Calculator"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 37,
+          "q": "How many geopolitical zones does Nigeria have?",
+          "opts": [
+            "Four",
+            "Five",
+            "Six",
+            "Seven"
+          ],
+          "ans": 2,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 38,
+          "q": "Choose the word that is opposite in meaning to 'expand'.",
+          "opts": [
+            "Increase",
+            "Extend",
+            "Contract",
+            "Develop"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 39,
+          "q": "If 5 pens cost ₦750, how much will 8 pens cost at the same rate?",
+          "opts": [
+            "₦900",
+            "₦1,000",
+            "₦1,200",
+            "₦1,500"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 40,
+          "q": "Which protocol is commonly used to transfer web pages securely?",
+          "opts": [
+            "HTTP",
+            "HTTPS",
+            "FTP",
+            "SMTP"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 41,
+          "q": "Which institution is responsible for maintaining monetary stability in Nigeria?",
+          "opts": [
+            "Central Bank of Nigeria",
+            "INEC",
+            "Nigerian Ports Authority",
+            "Federal Road Safety Corps"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 42,
+          "q": "Choose the correctly punctuated sentence.",
+          "opts": [
+            "Where are you going.",
+            "Where are you going?",
+            "Where are you going!",
+            "Where, are you going."
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 43,
+          "q": "Find 2/5 of 150.",
+          "opts": [
+            "30",
+            "50",
+            "60",
+            "75"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 44,
+          "q": "What is phishing?",
+          "opts": [
+            "A method of compressing files",
+            "A fraudulent attempt to obtain sensitive information",
+            "A computer cleaning process",
+            "A type of printer"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 45,
+          "q": "What is the capital of Kano State?",
+          "opts": [
+            "Dutse",
+            "Kano",
+            "Katsina",
+            "Zaria"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 46,
+          "q": "Choose the correct word: Neither Musa nor his friends ____ present.",
+          "opts": [
+            "Was",
+            "Is",
+            "Were",
+            "Has"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 47,
+          "q": "What is the perimeter of a square with a side of 9 cm?",
+          "opts": [
+            "18 cm",
+            "27 cm",
+            "36 cm",
+            "81 cm"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 48,
+          "q": "Which storage device uses flash memory?",
+          "opts": [
+            "USB flash drive",
+            "DVD-ROM",
+            "Magnetic tape",
+            "Floppy disk"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 49,
+          "q": "What is the primary role of the judiciary?",
+          "opts": [
+            "Making budgets",
+            "Interpreting laws and administering justice",
+            "Conducting elections",
+            "Collecting customs duties"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 50,
+          "q": "Choose the word closest in meaning to 'transparent'.",
+          "opts": [
+            "Clear",
+            "Hidden",
+            "Dark",
+            "Uncertain"
+          ],
+          "ans": 0,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 51,
+          "q": "Solve: 4x = 36.",
+          "opts": [
+            "6",
+            "8",
+            "9",
+            "12"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 52,
+          "q": "What does PDF stand for?",
+          "opts": [
+            "Portable Document Format",
+            "Personal Data File",
+            "Printed Document Folder",
+            "Program Data Form"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 53,
+          "q": "Which of these is a major function of the National Assembly?",
+          "opts": [
+            "Interpreting the Constitution in court",
+            "Making federal laws",
+            "Conducting presidential elections",
+            "Managing state schools"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 54,
+          "q": "Choose the antonym of 'generous'.",
+          "opts": [
+            "Kind",
+            "Selfish",
+            "Helpful",
+            "Friendly"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 55,
+          "q": "A sum of ₦10,000 is invested at 10% simple interest per annum for 2 years. Find the interest.",
+          "opts": [
+            "₦1,000",
+            "₦1,500",
+            "₦2,000",
+            "₦2,500"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 56,
+          "q": "Which of these is an example of a search engine?",
+          "opts": [
+            "Google",
+            "Windows",
+            "WhatsApp",
+            "PowerPoint"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 57,
+          "q": "Which of these is a fundamental democratic principle?",
+          "opts": [
+            "Rule by one person without limits",
+            "Rule of law",
+            "Suppression of voting",
+            "Absence of accountability"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 58,
+          "q": "Complete the sentence: The students have ____ their assignments.",
+          "opts": [
+            "Complete",
+            "Completing",
+            "Completed",
+            "Completes"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 59,
+          "q": "Convert 3.5 kilometres to metres.",
+          "opts": [
+            "350 m",
+            "3,050 m",
+            "3,500 m",
+            "35,000 m"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 60,
+          "q": "What is the main function of antivirus software?",
+          "opts": [
+            "Increase screen brightness",
+            "Detect and remove malicious software",
+            "Create presentations",
+            "Connect a monitor"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 61,
+          "q": "Which Nigerian body is responsible for road safety administration?",
+          "opts": [
+            "FRSC",
+            "NERC",
+            "NCC",
+            "NIMC"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 62,
+          "q": "Choose the correct comparative form of 'good'.",
+          "opts": [
+            "Gooder",
+            "Best",
+            "Better",
+            "More good"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 63,
+          "q": "What is the area of a rectangle measuring 12 cm by 5 cm?",
+          "opts": [
+            "17 cm²",
+            "34 cm²",
+            "60 cm²",
+            "120 cm²"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 64,
+          "q": "Which keyboard shortcut is commonly used to copy selected text?",
+          "opts": [
+            "Ctrl + X",
+            "Ctrl + C",
+            "Ctrl + V",
+            "Ctrl + Z"
+          ],
+          "ans": 1,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 65,
+          "q": "What is the primary purpose of a national census?",
+          "opts": [
+            "To elect leaders",
+            "To count and obtain information about the population",
+            "To register political parties",
+            "To issue passports"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 66,
+          "q": "Choose the correct meaning of 'reluctant'.",
+          "opts": [
+            "Unwilling",
+            "Excited",
+            "Certain",
+            "Careless"
+          ],
+          "ans": 0,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 67,
+          "q": "If a number is increased from 80 to 100, what is the percentage increase?",
+          "opts": [
+            "10%",
+            "20%",
+            "25%",
+            "30%"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 68,
+          "q": "Which of these is an example of cloud storage?",
+          "opts": [
+            "Google Drive",
+            "A desktop keyboard",
+            "A computer fan",
+            "A DVD drive"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 69,
+          "q": "Which level of government is closest to the people at the grassroots?",
+          "opts": [
+            "Federal",
+            "State",
+            "Local government",
+            "International"
+          ],
+          "ans": 2,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 70,
+          "q": "Choose the correct passive form: 'The teacher marked the scripts.'",
+          "opts": [
+            "The scripts marked the teacher.",
+            "The scripts were marked by the teacher.",
+            "The scripts are marking the teacher.",
+            "The teacher was marked by the scripts."
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 71,
+          "q": "Find the next number: 2, 4, 8, 16, ____.",
+          "opts": [
+            "18",
+            "24",
+            "30",
+            "32"
+          ],
+          "ans": 3,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 72,
+          "q": "What does LAN stand for?",
+          "opts": [
+            "Local Area Network",
+            "Large Access Node",
+            "Long Area Number",
+            "Linked Application Network"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 73,
+          "q": "Which of these is a major responsibility of the executive arm of government?",
+          "opts": [
+            "Implementing laws and policies",
+            "Interpreting court judgments",
+            "Making all judicial decisions",
+            "Conducting private elections"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 74,
+          "q": "Choose the word that best completes the sentence: He is good ____ mathematics.",
+          "opts": [
+            "In",
+            "At",
+            "On",
+            "For"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 75,
+          "q": "What is 7 squared?",
+          "opts": [
+            "14",
+            "21",
+            "42",
+            "49"
+          ],
+          "ans": 3,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 76,
+          "q": "Which of these is a strong password?",
+          "opts": [
+            "123456",
+            "password",
+            "Jamilu123",
+            "T9#mQ2!vLp7"
+          ],
+          "ans": 3,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 77,
+          "q": "What is the purpose of a secret ballot?",
+          "opts": [
+            "To make votes publicly known",
+            "To protect the privacy of a voter's choice",
+            "To allow multiple voting",
+            "To remove voter registration"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 78,
+          "q": "Choose the correct plural of 'analysis'.",
+          "opts": [
+            "Analysises",
+            "Analyses",
+            "Analysis",
+            "Analysi"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 79,
+          "q": "If 12 workers complete a task in 6 days, how many worker-days are required?",
+          "opts": [
+            "18",
+            "36",
+            "60",
+            "72"
+          ],
+          "ans": 3,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 80,
+          "q": "Which type of software is designed to manage computer hardware and provide services to applications?",
+          "opts": [
+            "System software",
+            "Presentation software",
+            "Graphics software",
+            "Entertainment software"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 81,
+          "q": "Which of these is a Nigerian natural resource?",
+          "opts": [
+            "Crude oil",
+            "Petroleum-free coal only",
+            "Snow",
+            "Natural ice"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 82,
+          "q": "Choose the word closest in meaning to 'obtain'.",
+          "opts": [
+            "Lose",
+            "Acquire",
+            "Reject",
+            "Destroy"
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 83,
+          "q": "A shop offers a 20% discount on an item priced at ₦5,000. What is the selling price?",
+          "opts": [
+            "₦3,000",
+            "₦3,500",
+            "₦4,000",
+            "₦4,500"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 84,
+          "q": "Which of these is a database management system?",
+          "opts": [
+            "MySQL",
+            "Microsoft Paint",
+            "VLC Media Player",
+            "Notepad"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 85,
+          "q": "Which of these promotes accountability in a democracy?",
+          "opts": [
+            "Freedom of information and public scrutiny",
+            "Banning all public discussion",
+            "Removing independent courts",
+            "Preventing elections"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 86,
+          "q": "Choose the correct sentence.",
+          "opts": [
+            "Each of the boys have a book.",
+            "Each of the boys has a book.",
+            "Each of the boys having a book.",
+            "Each of the boys are having a book."
+          ],
+          "ans": 1,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 87,
+          "q": "What is the value of 5! (5 factorial)?",
+          "opts": [
+            "25",
+            "60",
+            "100",
+            "120"
+          ],
+          "ans": 3,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 88,
+          "q": "What is the primary function of an IP address?",
+          "opts": [
+            "To identify a device or network interface on a network",
+            "To increase computer memory",
+            "To encrypt every document automatically",
+            "To control screen resolution"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 89,
+          "q": "Which Nigerian agency is responsible for issuing national identity numbers?",
+          "opts": [
+            "NIMC",
+            "INEC",
+            "FRSC",
+            "NCC"
+          ],
+          "ans": 0,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 90,
+          "q": "Choose the opposite of 'optimistic'.",
+          "opts": [
+            "Hopeful",
+            "Positive",
+            "Pessimistic",
+            "Confident"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 91,
+          "q": "The ratio of boys to girls is 2:3. If there are 20 boys, how many girls are there?",
+          "opts": [
+            "25",
+            "30",
+            "35",
+            "40"
+          ],
+          "ans": 1,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 92,
+          "q": "Which of these is used to create structured web pages?",
+          "opts": [
+            "HTML",
+            "SQL",
+            "Python only",
+            "FTP"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 93,
+          "q": "What is the main purpose of an independent electoral body?",
+          "opts": [
+            "To support only one political party",
+            "To administer elections impartially",
+            "To appoint judges",
+            "To control the national budget"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 94,
+          "q": "Choose the correct word: The news ____ encouraging.",
+          "opts": [
+            "Are",
+            "Were",
+            "Is",
+            "Have"
+          ],
+          "ans": 2,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 95,
+          "q": "What is the median of 3, 5, 7, 9 and 11?",
+          "opts": [
+            "5",
+            "7",
+            "8",
+            "9"
+          ],
+          "ans": 1,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 96,
+          "q": "Which of these is an example of a programming language?",
+          "opts": [
+            "Python",
+            "Google Drive",
+            "Windows Explorer",
+            "Adobe Reader"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        },
+        {
+          "id": 97,
+          "q": "Which of these is an important feature of a credible election?",
+          "opts": [
+            "Multiple voting",
+            "Transparent procedures",
+            "Voter intimidation",
+            "Unannounced result changes"
+          ],
+          "ans": 1,
+          "cat": "General Knowledge & INEC"
+        },
+        {
+          "id": 98,
+          "q": "Choose the correctly spelt word.",
+          "opts": [
+            "Privilege",
+            "Privelege",
+            "Priviledge",
+            "Privilage"
+          ],
+          "ans": 0,
+          "cat": "English & Verbal Reasoning"
+        },
+        {
+          "id": 99,
+          "q": "A class has 40 students. If 30% are absent, how many students are present?",
+          "opts": [
+            "12",
+            "20",
+            "28",
+            "30"
+          ],
+          "ans": 2,
+          "cat": "Mathematics & Numerical Reasoning"
+        },
+        {
+          "id": 100,
+          "q": "In a computer, what is the function of an algorithm?",
+          "opts": [
+            "To provide a step-by-step procedure for solving a problem",
+            "To increase the physical size of a monitor",
+            "To replace the operating system",
+            "To store electricity"
+          ],
+          "ans": 0,
+          "cat": "ICT & Logical Reasoning"
+        }
+      ]
+    }
+  ]
+}

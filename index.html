@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Computer-Based Test practice platform">
+    <title>CBT Examination Platform</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>INEC CBT Examination Platform</h1>
+        <p>Practice, prepare and assess your knowledge.</p>
+    </header>
+
+    <main>
+
+        <!-- Welcome Screen -->
+        <section id="welcome">
+            <h2>Welcome to Free Mock Test for INEC Staff  </h2>
+            <h2>Recruitment Preparation -Not affliated with INEC</h2>
+            <p>
+                Test your knowledge across four examination sessions.
+                Each session contains 100 questions and lasts 30 minutes.
+            </p>
+
+            <label for="sessionSelect">Select Examination Session:</label>
+
+            <select id="sessionSelect">
+                <option value="">Loading sessions...</option>
+            </select>
+
+            <button id="startButton" type="button" disabled>
+                Start Examination
+            </button>
+        </section>
+
+        <!-- Examination Screen -->
+        <section id="examScreen" hidden>
+
+            <div class="exam-header">
+                <h2 id="sessionTitle">Session</h2>
+                <div id="timer">30:00</div>
+            </div>
+
+            <div class="progress-container">
+                <p id="progressText">Question 1 of 100</p>
+                <p id="answerStatus">Answered: 0 | Unanswered: 100</p>
+                <progress id="progressBar" value="1" max="100"></progress>
+            </div>
+
+            <div class="question-navigation">
+                <h3>Question Navigation</h3>
+                <div id="questionGrid"></div>
+            </div>
+
+            <div class="question-container">
+                <p id="questionCategory"></p>
+                <h3 id="questionText">Question appears here</h3>
+
+                <div id="optionsContainer"></div>
+            </div>
+
+            <div id="submissionSummary" class="submission-summary">
+                <h3>Examination Summary</h3>
+                <p>Total Questions: <span id="totalQuestions">100</span></p>
+                <p>Answered: <span id="summaryAnswered">0</span></p>
+                <p>Unanswered: <span id="summaryUnanswered">100</span></p>
+            </div>
+
+            <div class="navigation-buttons">
+                <button id="previousButton" type="button" disabled>
+                    Previous
+                </button>
+
+                <button id="nextButton" type="button">
+                    Next
+                </button>
+
+                <button id="submitButton" type="button">
+                    Submit Examination
+                </button>
+            </div>
+
+        </section>
+
+        <!-- Results Screen -->
+        <section id="resultScreen" hidden>
+            <h2>Examination Results</h2>
+
+            <p id="scoreText"></p>
+            <p id="correctText"></p>
+            <p id="wrongText"></p>
+            <p id="timeUsedText"></p>
+
+            <button id="retakeButton" type="button">
+                Retake Examination
+            </button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 CBT Examination Platform. Powered by <b>Jamilu Abdullahi Kadiya</b></p>
+        <p>For Practice Purpose</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>
