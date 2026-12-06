@@ -26,6 +26,7 @@ const correctText = document.getElementById("correctText");
 const wrongText = document.getElementById("wrongText");
 const timeUsedText = document.getElementById("timeUsedText");
 const retakeButton = document.getElementById("retakeButton");
+const homeButton = document.getElementById("homeButton");
 const questionGrid = document.getElementById("questionGrid");
 
 // Examination data
@@ -329,6 +330,15 @@ retakeButton.addEventListener("click", () => {
         sessionSelect.value = selectedSessionIndex;
         startExamination();
     }
+});
+
+// Return to main page
+homeButton.addEventListener("click", () => {
+    clearInterval(timerInterval);
+    resultScreen.hidden = true;
+    examScreen.hidden = true;
+    welcomeScreen.hidden = false;
+    sessionSelect.value = "";
 });
 
 // Start button
