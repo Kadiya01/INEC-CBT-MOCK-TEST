@@ -406,14 +406,23 @@ document.addEventListener("keydown", (event) => {
         return;
     }
 
-    if (event.key === "ArrowLeft" && currentQuestionIndex > 0) {
+    if (event.ctrlKey || event.metaKey || event.altKey) {
+        return;
+    }
+
+    const key = event.key.toLowerCase();
+
+    if ((event.key === "ArrowLeft" || key === "p") && currentQuestionIndex > 0) {
         currentQuestionIndex--;
         renderQuestion();
-    } else if (event.key === "ArrowRight" && currentQuestionIndex < questions.length - 1) {
+    } else if ((event.key === "ArrowRight" || key === "n") && currentQuestionIndex < questions.length - 1) {
         currentQuestionIndex++;
         renderQuestion();
-    } else if (["1", "2", "3", "4"].includes(event.key)) {
-        const optionIndex = Number(event.key) - 1;
+    } else if (key === "s") {
+        submitButton.click();
+    } else if (["1", "2", "3", "4", "a", "b", "c", "d"].includes(key)) {
+        const optionMap = { "1": 0, "a": 0, "2": 1, "b": 1, "3": 2, "c": 2, "4": 3, "d": 3 };
+        const optionIndex = optionMap[key];
         if (questions[currentQuestionIndex] && optionIndex < questions[currentQuestionIndex].opts.length) {
             answers[currentQuestionIndex] = optionIndex;
             renderQuestion();
