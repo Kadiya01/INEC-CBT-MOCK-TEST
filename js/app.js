@@ -258,7 +258,13 @@ function renderQuestion() {
         });
 
         label.appendChild(radio);
-        label.appendChild(document.createTextNode(" " + option));
+
+        const keyBadge = document.createElement("span");
+        keyBadge.className = "option-key";
+        keyBadge.textContent = String.fromCharCode(65 + index);
+        label.appendChild(keyBadge);
+
+        label.appendChild(document.createTextNode(option));
 
         optionsContainer.appendChild(label);
     });
