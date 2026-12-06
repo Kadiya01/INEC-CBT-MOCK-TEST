@@ -334,5 +334,20 @@ retakeButton.addEventListener("click", () => {
 // Start button
 startButton.addEventListener("click", startExamination);
 
+// Previous and Next buttons
+previousButton.addEventListener("click", () => {
+    if (currentQuestionIndex > 0) {
+        currentQuestionIndex--;
+        renderQuestion();
+    }
+});
+
+nextButton.addEventListener("click", () => {
+    if (currentQuestionIndex < questions.length - 1) {
+        currentQuestionIndex++;
+        renderQuestion();
+    }
+});
+
 // Load sessions when page opens
 loadSessions();
