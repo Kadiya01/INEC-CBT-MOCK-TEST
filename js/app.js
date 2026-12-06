@@ -28,6 +28,12 @@ const timeUsedText = document.getElementById("timeUsedText");
 const retakeButton = document.getElementById("retakeButton");
 const homeButton = document.getElementById("homeButton");
 const questionGrid = document.getElementById("questionGrid");
+const toastBanner = document.getElementById("toastBanner");
+const confirmModal = document.getElementById("confirmModal");
+const confirmModalBody = document.getElementById("confirmModalBody");
+const confirmSubmitButton = document.getElementById("confirmSubmitButton");
+const cancelSubmitButton = document.getElementById("cancelSubmitButton");
+const reviewContainer = document.getElementById("reviewContainer");
 
 // Examination data
 let examSessions = [];
@@ -107,6 +113,16 @@ function formatTime(seconds) {
 // Update timer display
 function updateTimerDisplay() {
     timerDisplay.textContent = formatTime(timeRemaining);
+    timerDisplay.classList.toggle("warning", timeRemaining <= 300 && timeRemaining > 60);
+    timerDisplay.classList.toggle("danger", timeRemaining <= 60);
+}
+
+function showToast(message) {
+    toastBanner.textContent = message;
+    toastBanner.hidden = false;
+    setTimeout(() => {
+        toastBanner.hidden = true;
+    }, 6000);
 }
 
 // Start countdown
@@ -122,7 +138,7 @@ function startTimer() {
 
         if (timeRemaining === 300 && !warningShown) {
             warningShown = true;
-            alert("Warning: Only 5 minutes remaining!");
+            showToast("Warning: Only 5 minutes remaining!");
         }
 
         if (timeRemaining <= 0) {
@@ -130,9 +146,6 @@ function startTimer() {
             updateTimerDisplay();
 
             clearInterval(timerInterval);
-
-            alert("Your examination time has ended. Your answers will be submitted automatically.");
-
             submitExamination();
         }
     }, 1000);
@@ -192,18 +205,9 @@ function renderQuestion() {
 
     const unansweredCount = questions.length - answeredCount;
 
-    // Update answer status and submission summary.
+    // Update answer status.
     document.getElementById("answerStatus").textContent =
         `Answered: ${answeredCount} | Unanswered: ${unansweredCount}`;
-
-    document.getElementById("totalQuestions").textContent =
-        questions.length;
-
-    document.getElementById("summaryAnswered").textContent =
-        answeredCount;
-
-    document.getElementById("summaryUnanswered").textContent =
-        unansweredCount;
 
     // Rebuild question navigation.
     questionGrid.innerHTML = "";
@@ -217,6 +221,7 @@ function renderQuestion() {
 
         if (answers[index] !== null) {
             button.classList.add("answered");
+            button.title = "Answered";
         }
 
         if (index === currentQuestionIndex) {
@@ -237,6 +242,9 @@ function renderQuestion() {
     question.opts.forEach((option, index) => {
         const label = document.createElement("label");
         label.className = "answer-option";
+        if (answers[currentQuestionIndex] === index) {
+            label.classList.add("selected");
+        }
 
         const radio = document.createElement("input");
         radio.type = "radio";
@@ -300,11 +308,38 @@ function calculateResults() {
     timeUsedText.textContent =
         `Time Used: ${formatTime(timeUsed)}`;
 
+    // Render post-exam answer review
+    reviewContainer.innerHTML = "";
+    questions.forEach((question, index) => {
+        const userAns = answers[index];
+        const isCorrect = userAns === question.ans;
+
+        const item = document.createElement("div");
+        item.className = `review-item ${isCorrect ? "correct" : "wrong"}`;
+
+        const qEl = document.createElement("p");
+        qEl.className = "review-q";
+        qEl.textContent = `${index + 1}. ${question.q}`;
+
+        const metaEl = document.createElement("p");
+        metaEl.className = "review-meta";
+        const userText = userAns !== null ? question.opts[userAns] : "Unanswered";
+        const correctOptText = question.opts[question.ans];
+        metaEl.textContent = isCorrect
+            ? `Your answer: ${userText} (Correct)`
+            : `Your answer: ${userText} | Correct answer: ${correctOptText}`;
+
+        item.appendChild(qEl);
+        item.appendChild(metaEl);
+        reviewContainer.appendChild(item);
+    });
+
+    confirmModal.hidden = true;
     examScreen.hidden = true;
     resultScreen.hidden = false;
 }
 
-// Manual submission
+// Manual submission (in-page modal)
 submitButton.addEventListener("click", () => {
     const answeredCount = answers.filter(
         answer => answer !== null
@@ -312,16 +347,22 @@ submitButton.addEventListener("click", () => {
 
     const unansweredCount = questions.length - answeredCount;
 
-    const message =
-        "FINAL EXAMINATION SUBMISSION\n\n" +
+    confirmModalBody.textContent =
         `Total Questions: ${questions.length}\n` +
         `Answered: ${answeredCount}\n` +
         `Unanswered: ${unansweredCount}\n\n` +
-        "Do you want to submit your examination?";
+        "Are you sure you want to submit your examination?";
 
-    if (confirm(message)) {
-        submitExamination();
-    }
+    confirmModal.hidden = false;
+});
+
+cancelSubmitButton.addEventListener("click", () => {
+    confirmModal.hidden = true;
+});
+
+confirmSubmitButton.addEventListener("click", () => {
+    confirmModal.hidden = true;
+    submitExamination();
 });
 
 // Retake examination
@@ -356,6 +397,27 @@ nextButton.addEventListener("click", () => {
     if (currentQuestionIndex < questions.length - 1) {
         currentQuestionIndex++;
         renderQuestion();
+    }
+});
+
+// Keyboard shortcuts during exam
+document.addEventListener("keydown", (event) => {
+    if (examScreen.hidden || !confirmModal.hidden) {
+        return;
+    }
+
+    if (event.key === "ArrowLeft" && currentQuestionIndex > 0) {
+        currentQuestionIndex--;
+        renderQuestion();
+    } else if (event.key === "ArrowRight" && currentQuestionIndex < questions.length - 1) {
+        currentQuestionIndex++;
+        renderQuestion();
+    } else if (["1", "2", "3", "4"].includes(event.key)) {
+        const optionIndex = Number(event.key) - 1;
+        if (questions[currentQuestionIndex] && optionIndex < questions[currentQuestionIndex].opts.length) {
+            answers[currentQuestionIndex] = optionIndex;
+            renderQuestion();
+        }
     }
 });
 

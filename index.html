@@ -42,21 +42,39 @@
 
             <div class="exam-header">
                 <h2 id="sessionTitle">Session</h2>
-                <div id="timer">30:00</div>
+                <div id="timer" aria-live="polite">30:00</div>
             </div>
 
+            <div id="toastBanner" class="toast-banner" role="status" aria-live="polite" hidden></div>
+
             <div class="progress-container">
-                <p id="progressText">Question 1 of 100</p>
+                <p id="progressText" aria-live="polite">Question 1 of 100</p>
                 <p id="answerStatus">Answered: 0 | Unanswered: 100</p>
                 <progress id="progressBar" value="1" max="100"></progress>
             </div>
 
             <div class="exam-body">
-                <div class="question-container">
-                    <p id="questionCategory"></p>
-                    <h3 id="questionText">Question appears here</h3>
+                <div class="question-column">
+                    <div class="question-container">
+                        <p id="questionCategory"></p>
+                        <h3 id="questionText">Question appears here</h3>
 
-                    <div id="optionsContainer"></div>
+                        <div id="optionsContainer"></div>
+                    </div>
+
+                    <div class="navigation-buttons">
+                        <button id="previousButton" type="button" disabled>
+                            Previous
+                        </button>
+
+                        <button id="nextButton" type="button">
+                            Next
+                        </button>
+
+                        <button id="submitButton" type="button">
+                            Submit Examination
+                        </button>
+                    </div>
                 </div>
 
                 <div class="question-navigation">
@@ -65,44 +83,44 @@
                 </div>
             </div>
 
-            <div id="submissionSummary" class="submission-summary">
-                <h3>Examination Summary</h3>
-                <p>Total Questions: <span id="totalQuestions">100</span></p>
-                <p>Answered: <span id="summaryAnswered">0</span></p>
-                <p>Unanswered: <span id="summaryUnanswered">100</span></p>
-            </div>
-
-            <div class="navigation-buttons">
-                <button id="previousButton" type="button" disabled>
-                    Previous
-                </button>
-
-                <button id="nextButton" type="button">
-                    Next
-                </button>
-
-                <button id="submitButton" type="button">
-                    Submit Examination
-                </button>
-            </div>
-
         </section>
+
+        <!-- Submission Confirmation Modal -->
+        <div id="confirmModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="confirmModalTitle" hidden>
+            <div class="modal-card">
+                <h3 id="confirmModalTitle">Submit Examination?</h3>
+                <p id="confirmModalBody"></p>
+                <div class="modal-actions">
+                    <button id="cancelSubmitButton" type="button" class="btn-secondary">Continue Exam</button>
+                    <button id="confirmSubmitButton" type="button">Yes, Submit</button>
+                </div>
+            </div>
+        </div>
 
         <!-- Results Screen -->
         <section id="resultScreen" hidden>
             <h2>Examination Results</h2>
 
-            <p id="scoreText"></p>
-            <p id="correctText"></p>
-            <p id="wrongText"></p>
-            <p id="timeUsedText"></p>
+            <div class="result-summary">
+                <p id="scoreText"></p>
+                <p id="correctText"></p>
+                <p id="wrongText"></p>
+                <p id="timeUsedText"></p>
+            </div>
 
-            <button id="retakeButton" type="button">
-                Retake Examination
-            </button>
-            <button id="homeButton" type="button">
-                Back to Home
-            </button>
+            <div class="result-actions">
+                <button id="retakeButton" type="button">
+                    Retake Examination
+                </button>
+                <button id="homeButton" type="button" class="btn-secondary">
+                    Back to Home
+                </button>
+            </div>
+
+            <div id="reviewSection" class="review-section">
+                <h3>Answer Review</h3>
+                <div id="reviewContainer"></div>
+            </div>
         </section>
 
     </main>
