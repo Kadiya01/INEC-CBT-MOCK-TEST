@@ -102,12 +102,21 @@ footer {
 /* Examination screen */
 #examScreen,
 #resultScreen {
-    max-width: 850px;
+    max-width: 1100px;
+    width: 100%;
     margin: 30px auto;
     padding: 30px;
     background: #FFFFFF;
     border-radius: 12px;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.exam-body {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 25px;
+    align-items: start;
+    margin-bottom: 25px;
 }
 
 /* Examination header */
@@ -294,8 +303,11 @@ footer {
 
 #questionGrid {
     display: grid;
-    grid-template-columns: repeat(10, minmax(0, 1fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 8px;
+    max-height: 420px;
+    overflow-y: auto;
+    padding-right: 4px;
 }
 
 .question-number {
@@ -322,6 +334,12 @@ footer {
 
 .question-number:hover {
     border-color: #1B5E20;
+}
+
+@media (max-width: 850px) {
+    .exam-body {
+        grid-template-columns: 1fr;
+    }
 }
 
 @media (max-width: 600px) {
