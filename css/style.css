@@ -123,11 +123,17 @@ footer {
 
 /* Examination header */
 .exam-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: #FFFFFF;
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 15px;
-    margin-bottom: 25px;
+    padding: 12px 0;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #E2E8F0;
 }
 
 .exam-header h2 {
